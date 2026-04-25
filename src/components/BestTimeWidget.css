@@ -1,0 +1,139 @@
+.best-time-widget {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(125,184,122,0.2);
+  animation: fadeUp 0.5s ease 0.1s both;
+}
+
+.time-header {
+  margin-bottom: 12px;
+}
+
+.current-crowd {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.crowd-now {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.crowd-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.crowd-label {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.crowd-percent {
+  font-size: 11px;
+  color: var(--text-light);
+  font-family: 'DM Mono', monospace;
+}
+
+/* Bar Chart */
+.crowd-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 70px;
+  margin-bottom: 6px;
+  padding: 0 2px;
+}
+
+.crowd-bar-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  position: relative;
+  cursor: pointer;
+}
+
+.crowd-bar {
+  width: 100%;
+  min-height: 3px;
+  border-radius: 3px 3px 0 0;
+  transition: all 0.3s ease;
+}
+
+.crowd-bar-wrap:hover .crowd-bar {
+  opacity: 1 !important;
+}
+
+.now-marker {
+  position: absolute;
+  bottom: -14px;
+  font-size: 8px;
+  color: var(--sun);
+}
+
+.chart-tooltip {
+  text-align: center;
+  font-size: 11px;
+  color: var(--text-mid);
+  font-family: 'DM Mono', monospace;
+  margin: 4px 0 8px;
+  background: var(--warm-white);
+  padding: 4px;
+  border-radius: 6px;
+}
+
+/* Best Times */
+.best-times-list {
+  border-top: 1px solid rgba(125,184,122,0.2);
+  padding-top: 12px;
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.best-times-title {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-light);
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.best-time-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px;
+  background: rgba(125,184,122,0.08);
+  border-radius: 8px;
+  border: 1px solid rgba(125,184,122,0.15);
+}
+
+.bt-icon {
+  font-size: 18px;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.bt-time {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--forest);
+}
+
+.bt-reason {
+  font-size: 11px;
+  color: var(--text-light);
+}

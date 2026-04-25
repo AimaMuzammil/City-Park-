@@ -1,0 +1,72 @@
+.ff-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+  border-bottom: 2px solid rgba(125,184,122,0.2);
+  padding-bottom: 12px;
+}
+
+.ff-tab {
+  padding: 9px 20px;
+  border: 1.5px solid rgba(125,184,122,0.3);
+  border-radius: 50px;
+  background: white;
+  color: var(--text-mid);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ff-tab:hover { background: var(--leaf); color: var(--forest); }
+.ff-tab.active { background: var(--forest); color: white; border-color: var(--forest); }
+
+.ff-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.ff-card {
+  background: white;
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid rgba(125,184,122,0.18);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.ff-card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.ff-icon { font-size: 28px; line-height: 1; }
+
+.ff-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--forest);
+}
+
+.ff-scientific {
+  font-size: 11px;
+  font-style: italic;
+  color: var(--text-light);
+}
+
+.ff-desc {
+  font-size: 12px !important;
+  color: var(--text-mid) !important;
+  line-height: 1.6 !important;
+  margin-bottom: 8px !important;
+}
+
+.ff-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+
+@media (max-width: 560px) {
+  .ff-grid { grid-template-columns: 1fr; }
+}
